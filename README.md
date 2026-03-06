@@ -1,5 +1,5 @@
-# COMP2011 PA2: Simplified MineSweeper Game Using Recursion
-This is the solution for COMP2011 Fall 2024 PA2 (Hong Kong University of Science and Technology), a simplified Minesweeper game implemented with recursion in C++.
+# Simplified MineSweeper Game Using Recursion
+This is a simplified Minesweeper game implemented with recursion in C++.
 
 ## Project Overview
 The project implements a text-based Minesweeper game core logic using **recursion** (loops are prohibited for key recursive functions). Key features:

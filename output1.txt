@@ -1,0 +1,243 @@
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter the map file name: The real map: 
+  0 1 2 3 4 5 6 7 8 
+0 . . * . . * * . . 
+1 . . . . . . * . . 
+2 . . . . . . . * . 
+3 . . . . . . * * . 
+4 . . . . . . . . . 
+5 * . . . . . . . . 
+6 . . . . . . . . . 
+7 . . . . . . . . * 
+8 . * . . . . . . . 
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0 . . . . . . . . . 
+1 . . . . . . . . . 
+2 . . . . . . . . . 
+3 . . . . . . . . . 
+4 . . . . . . . . . 
+5 . . . . . . . . . 
+6 . . . . . . . . . 
+7 . . . . . . . . . 
+8 . . . . . . . . . 
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 0 0
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . . . . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 . 1           1 1 
+7 . 1 1         1 . 
+8 . . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 23
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 6 0
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . . . . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 . 1 1         1 . 
+8 . . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 22
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 7 0
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . . . . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 . . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 21
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 8 0
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . . . . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 20
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 0 3
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 . . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 19
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 0 4
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . . . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 18
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 0 7
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2 . 
+1   1 1 1 1 3 . . . 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 17
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 0 8
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2   
+1   1 1 1 1 3 . 3 1 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 . 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 14
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 8 8
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2   
+1   1 1 1 1 3 . 3 1 
+2           2 . . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 1 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 13
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 2 6
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2   
+1   1 1 1 1 3 . 3 1 
+2           2 4 . . 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 1 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 12
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 2 8
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2   
+1   1 1 1 1 3 . 3 1 
+2           2 4 . 2 
+3           1 . . . 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 1 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 11
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Success: Explore the current map at row/column: 3 8
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0   1 . 1 1 . . 2   
+1   1 1 1 1 3 . 3 1 
+2           2 4 . 2 
+3           1 . . 2 
+4 1 1       1 2 2 1 
+5 . 1               
+6 1 1           1 1 
+7 1 1 1         1 . 
+8 1 . 1         1 1 
+The total number of mines in the real map is: 10
+The total number of empty cells in the current map is: 10
+Game finished! All non-mine cells are explored!

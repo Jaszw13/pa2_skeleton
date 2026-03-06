@@ -1,0 +1,23 @@
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter the map file name: The real map: 
+  0 1 2 3 4 5 6 7 8 
+0 . . . . * . . . . 
+1 . . . . * . . . . 
+2 * * * * . * * * * 
+3 . . . . * . . . . 
+4 . . . . * . . . . 
+The current map: 
+  0 1 2 3 4 5 6 7 8 
+0 . . . . . . . . . 
+1 . . . . . . . . . 
+2 . . . . . . . . . 
+3 . . . . . . . . . 
+4 . . . . . . . . . 
+== Game Menu ==
+0: Exit the Game
+1: Load mine map
+2: Make a move
+Enter your option: Enter your move (row column): Game over: hit a mine at row/column: 4 4
